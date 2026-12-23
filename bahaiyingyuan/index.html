@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八海影院_私人影院加盟_家庭影院设备方案</title>
+<meta name="description" content="八海影院是专注私人影院与家庭影院的品牌，提供影院加盟、影音设备、声学设计、包厢定制与选片服务，欢迎到店体验。">
+<meta name="keywords" content="八海影院,私人影院,家庭影院,影院加盟,影音设备">
+<meta name="theme-color" content="#0b3b47">
+<link rel="canonical" href="https://www.bahai-cinema.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="八海影院_私人影院加盟_家庭影院设备方案">
+<meta property="og:description" content="八海影院是专注私人影院与家庭影院的品牌，提供影院加盟、影音设备、声学设计、包厢定制与选片服务，欢迎到店体验。">
+<meta property="og:locale" content="zh_CN">
+<style>
+*{box-sizing:border-box}
+:root{
+  --brand:#0b3b47;
+  --brand-deep:#072a33;
+  --brand-2:#1a7f8c;
+  --gold:#d9a45b;
+  --gold-soft:#f3e2c6;
+  --ink:#16333a;
+  --ink-2:#3f5c63;
+  --line:#d7e2e4;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(7,42,51,.10);
+  --maxw:1180px;
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#12262b;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(7,42,51,.94);backdrop-filter:blur(8px);color:#eaf4f5;border-bottom:1px solid rgba(255,255,255,.08)}
+.head-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;letter-spacing:.06em;color:#fff}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand-2),var(--gold));display:grid;place-items:center;color:#06232a;font-weight:900;font-size:.95rem}
+.logo small{display:block;font-size:.66rem;font-weight:500;letter-spacing:.22em;color:#a9c9ce}
+.nav-toggle{display:none;font-size:.9rem;border:1px solid rgba(255,255,255,.3);padding:.4rem .75rem;border-radius:10px}
+.site-nav ul{display:flex;gap:1.1rem;flex-wrap:wrap}
+.site-nav a{font-size:.94rem;color:#d6e8ea;padding:.35rem .1rem;border-bottom:2px solid transparent;transition:.2s}
+.site-nav a:hover,.site-nav a:focus{border-bottom-color:var(--gold);color:#fff}
+.head-cta{background:var(--gold);color:#12262b;font-weight:700;padding:.5rem 1rem;border-radius:999px;font-size:.88rem;transition:.2s}
+.head-cta:hover{filter:brightness(1.08);transform:translateY(-1px)}
+
+/* hero */
+.hero{position:relative;color:#eaf4f5;overflow:hidden;background:
+  linear-gradient(115deg,rgba(7,42,51,.94) 0%,rgba(11,59,71,.86) 48%,rgba(26,127,140,.62) 100%),
+  url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;}
+.hero-inner{padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,6vw,4.5rem);display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.24em;color:var(--gold-soft);border:1px solid rgba(243,226,198,.4);padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.2;margin:0 0 1rem;color:#fff}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{max-width:36rem;color:#cfe3e6;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;transition:.22s}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),#2fa3af);color:#02222a;box-shadow:0 8px 22px rgba(26,127,140,.38)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(26,127,140,.5)}
+.btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px)}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;letter-spacing:.04em}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--gold);line-height:1.3}
+.hero-stats span{font-size:.78rem;color:#bcd6da}
+.hero-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:#d3e7ea;padding:.4rem 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.hero-list li:last-child{border-bottom:none}
+.dot{color:var(--gold);font-weight:800}
+
+/* section basics */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-alt{background:var(--card)}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;color:var(--brand-deep)}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.76rem;letter-spacing:.22em;color:var(--brand-2);font-weight:700;text-transform:uppercase}
+
+/* intro split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.frame{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.frame img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.frame:hover img{transform:scale(1.04)}
+.intro-text h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-deep);margin:.4rem 0 .8rem}
+.intro-text p{color:var(--ink-2);margin:0 0 .9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem}
+.chip{font-size:.8rem;padding:.3rem .8rem;border-radius:999px;background:#e6f1f2;color:var(--brand);border:1px solid var(--line)}
+
+/* services grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand-2),var(--gold));transition:width .35s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6d8}
+.card:hover::after{width:100%}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem;color:var(--brand-deep)}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.card-icon{width:42px;height:42px;border-radius:12px;background:#e6f1f2;display:grid;place-items:center;font-size:1.2rem;margin-bottom:.7rem;color:var(--brand-2)}
+
+/* filter + cases */
+.filter-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag-btn{padding:.4rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.86rem;color:var(--ink-2);transition:.2s}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem}
+.search-box input{border:none;background:none;outline:none;font-size:.9rem;width:11rem;color:var(--ink)}
+.search-box input::placeholder{color:#8ba7ac}
+.case{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.case img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.case:hover img{transform:scale(1.05)}
+.case-body{padding:1.1rem 1.2rem 1.3rem}
+.case meta,.case-meta{font-size:.76rem;letter-spacing:.12em;color:var(--brand-2);font-weight:700}
+.case-body h3{font-size:1.02rem;margin:.45rem 0 .5rem;color:var(--brand-deep)}
+.case-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem}
+.case-actions{display:flex;gap:.6rem;align-items:center;margin-top:auto}
+.like-btn,.fav-btn,.copy-btn{display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;padding:.35rem .75rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:.2s}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.on{background:#fdeeee;border-color:#f0b8b8;color:#c8452f}
+.fav-btn.on{background:var(--gold-soft);border-color:var(--gold);color:#8a6218}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:step}
+.step{background:var(--card);border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);position:relative}
+.step::before{counter-increment:step;content:"0" counter(step);position:absolute;right:1rem;top:.7rem;font-size:1.6rem;font-weight:800;color:#e3eef0}
+.step h3{font-size:1rem;margin:0 0 .45rem;color:var(--brand-deep)}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* numbers */
+.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.2rem;text-align:center}
+.num{background:linear-gradient(160deg,var(--brand-deep),var(--brand));color:#eaf4f5;border-radius:var(--radius);padding:1.6rem 1rem}
+.num strong{display:block;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--gold);line-height:1.2}
+.num span{font-size:.85rem;color:#b8d3d7}
+
+/* article list */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.news-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:.25s}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-item time{font-size:.76rem;color:var(--brand-2);letter-spacing:.1em}
+.news-item h3{font-size:1.02rem;margin:.4rem 0 .5rem;color:var(--brand-deep)}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.8rem;transition:.2s}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(7,42,51,.07)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-deep);font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.contact-info li{display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.94rem;color:var(--ink-2)}
+.contact-info li b{color:var(--brand-deep);min-width:5.2rem;font-weight:700}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.form-card h3{margin:0 0 1rem;font-size:1.05rem;color:var(--brand-deep)}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.84rem;color:var(--ink-2);margin-bottom:.3rem}
+.field input,.field select,.field textarea{width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;background:#fbfdfd;color:var(--ink)}
+.field textarea{min-height:92px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.form-tip{font-size:.8rem;color:var(--ink-2);margin:.4rem 0 0}
+.form-ok{display:none;background:#e7f6ef;border:1px solid #9fd8bd;color:#166a45;border-radius:10px;padding:.7rem .9rem;font-size:.9rem;margin-top:.8rem}
+.form-ok.show{display:block}
+
+/* footer */
+.site-foot{background:var(--brand-deep);color:#b9d2d6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.site-foot h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-foot p{font-size:.88rem;margin:0 0 .6rem}
+.site-foot li a{font-size:.88rem;transition:.2s}
+.site-foot li a:hover{color:var(--gold)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:var(--brand-deep);color:#eaf4f5;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:70;box-shadow:0 8px 22px rgba(7,42,51,.3)}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-2)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(7,42,51,.6);display:none;place-items:center;padding:1.2rem;z-index:90}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:26rem;width:100%;padding:1.6rem;box-shadow:0 20px 60px rgba(0,0,0,.3);position:relative}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-deep)}
+.modal-box p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-close{position:absolute;right:.8rem;top:.6rem;font-size:1.3rem;color:var(--ink-2);line-height:1}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding-top:2.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:var(--brand-deep);border-top:1px solid rgba(255,255,255,.1);display:none;padding:.6rem 1.2rem 1rem}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{display:block;padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  .head-cta{display:none}
+  .split,.contact{grid-template-columns:1fr;gap:1.6rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr;gap:1.3rem}
+  .search-box input{width:8rem}
+  .filter-bar{align-items:stretch}
+}
+@media (max-width:480px){
+  .wrap{width:min(100% - 1.6rem,var(--maxw))}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+  .case-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-bar">
+    <a class="logo" href="#top" aria-label="八海影院首页">
+      <span class="logo-mark" aria-hidden="true">八海</span>
+      <span>八海影院<small>BAHAI CINEMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#services">影院服务</a></li>
+        <li><a href="#cases">实景案例</a></li>
+        <li><a href="#process">定制流程</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约体验</a></li>
+      </ul>
+    </nav>
+    <a class="head-cta" href="#contact">预约到店</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">PRIVATE CINEMA · 私人影院定制</span>
+        <h1>八海影院：把一场<em>私人观影</em>做成可复制的空间作品</h1>
+        <p>八海影院专注私人影院、家庭影院与小型放映空间的设计、设备集成与运营支持，从声学隔音、投影校色到选片系统，一套方案解决“好看、好听、好经营”三个问题。2026 年度城市体验店已开放预约，欢迎到店感受真实观影效果。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看实景案例</a>
+          <a class="btn btn-ghost" href="#contact">预约免费勘测</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>品牌实况</h2>
+        <div class="hero-stats">
+          <div><strong>68</strong><span>城市服务网络</span></div>
+          <div><strong>420+</strong><span>已交付影院</span></div>
+          <div><strong>12</strong><span>年声学经验</span></div>
+        </div>
+        <ul class="hero-list" style="margin-top:1.2rem">
+          <li><span class="dot">◆</span>原厂声学团队驻场测绘，先测再设计</li>
+          <li><span class="dot">◆</span>整包设备一站式集成，避免多方扯皮</li>
+          <li><span class="dot">◆</span>加盟客户享受选片库与运营培训支持</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about">
+    <div class="wrap split">
+      <div class="frame">
+        <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=70" alt="八海影院私人影院包厢内的阶梯观影座椅与暖色灯光" loading="lazy" width="900" height="675">
+      </div>
+      <div class="intro-text">
+        <span class="kicker">ABOUT BAHAI</span>
+        <h2>八海影院是一家以声学为底子、以场景为表达的空间品牌</h2>
+        <p>八海影院起步于影音工程团队，最初只为发烧友搭建家庭影院，后来逐渐发现：真正影响观影体验的并不是某一件昂贵的设备，而是画面、声音、座椅、灯光与隔音之间的配合。于是我们把这种配合能力标准化，形成了今天八海影院的三大产品线——家庭影院整装、商业私人影院空间、影院加盟运营。</p>
+        <p>每一个八海影院项目都从一次上门勘测开始。工程师会记录房间的长宽高、门洞位置、承重结构与周边噪音环境，再据此计算声场、确定座椅排布、选择投影与音响配置。我们坚持“能测的绝不猜”，设计方案里的每一项参数都对应实测数据，避免后期返工。</p>
+        <p>我们相信，私人影院的价值不只是“看电影”，而是一段被打断的日常。八海影院希望用可控的成本，把这份完整体验交到客户手中。</p>
+        <div class="chips">
+          <span class="chip">声学隔音</span>
+          <span class="chip">投影校色</span>
+          <span class="chip">座椅选型</span>
+          <span class="chip">智能中控</span>
+          <span class="chip">选片系统</span>
+          <span class="chip">运营培训</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SERVICE</span>
+        <h2>八海影院的核心服务</h2>
+        <p>围绕“看、听、坐、管”四个维度，八海影院提供从空间规划到长期运维的完整服务，不同预算与面积均有对应方案。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🎬</div>
+          <h3>私人影院空间设计</h3>
+          <p>从包厢面积、座位数量到银幕比例逐项核算，输出平面布局、声场示意与渲染图，确保小空间也能获得均匀的声压分布和舒适视线。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🔊</div>
+          <h3>家庭影院设备集成</h3>
+          <p>按房间条件匹配投影机、幕布、功放与音箱。八海影院坚持整套调试交付，包含环绕声校准、画面几何校正与线材隐蔽施工。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🏬</div>
+          <h3>商业影院加盟</h3>
+          <p>面向想在本地开私人影院包厢的创业者，八海影院提供品牌授权、设备集采、空间标准化与前期运营培训，帮助降低试错成本。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🔇</div>
+          <h3>声学隔音改造</h3>
+          <p>针对住宅楼与商铺的噪音限制，设计墙体空中声桥、浮筑地板与吸声扩散组合，减少低频外泄，让深夜观影不再顾虑邻里。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">💡</div>
+          <h3>灯光与氛围系统</h3>
+          <p>影厅灯光采用可调色温与分场景控制，开场、观影、散场与清洁模式一键切换，兼顾观影沉浸与日常使用便利。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📱</div>
+          <h3>智能中控与选片</h3>
+          <p>触控面板统一管理投影、音响、灯光与空调，选片库按类型、画质与时长分类，店员无需专业培训也能快速上手。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CASE STUDY</span>
+        <h2>八海影院近期落地案例</h2>
+        <p>以下项目覆盖住宅家庭影院、商业包厢与社区共享影厅三类场景，可按类型筛选或直接搜索，查看每个项目的真实配置思路。</p>
+      </div>
+      <div class="filter-bar">
+        <div class="tags" id="tagBar" role="group" aria-label="案例类型筛选">
+          <button class="tag-btn active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="home" type="button">家庭影院</button>
+          <button class="tag-btn" data-tag="shop" type="button">商业包厢</button>
+          <button class="tag-btn" data-tag="comm" type="button">共享影厅</button>
+        </div>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="caseSearch" placeholder="搜索案例关键词" aria-label="搜索案例关键词">
+        </div>
+      </div>
+      <div class="grid-3" id="caseGrid">
+        <article class="card case" data-tag="home" data-keys="别墅 家庭影院 地下 层 隔音 7.1">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="八海影院别墅地下家庭影院案例，深色墙面与多座位观影区" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <div class="case-meta">家庭影院 · 别墅地下层</div>
+            <h3>湖畔别墅 7.1 声道家庭影院</h3>
+            <p>利用 6.8 米进深的地下空间，八海影院采用浮筑地板与双层石膏板隔音，配置 135 英寸固定幕布与嵌入式音箱，低频外泄降低明显。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">126</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="湖畔别墅 7.1 声道家庭影院">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card case" data-tag="shop" data-keys="商业 包厢 影院 加盟 商场 双人">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="八海影院商业私人影院包厢案例，双人沙发与霓虹氛围灯" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <div class="case-meta">商业包厢 · 购物中心</div>
+            <h3>商圈四间双人主题观影包厢</h3>
+            <p>面宽仅 3.4 米的小型商铺被划分为四间双人包厢，八海影院采用短焦投影与吸声软包控制串音，开业首月周末时段基本满场。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">203</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="商圈四间双人主题观影包厢">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card case" data-tag="comm" data-keys="社区 共享 影厅 亲子 少儿 放映">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="八海影院社区共享影厅案例，阶梯座椅与宽大银幕" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <div class="case-meta">共享影厅 · 社区文化中心</div>
+            <h3>社区三层共享影厅与亲子放映区</h3>
+            <p>为社区活动中心设计可分时段的共享影厅，白天用于亲子动画专场，晚上开放包场预约，八海影院提供选片清单与值班流程建议。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">97</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="社区三层共享影厅与亲子放映区">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card case" data-tag="home" data-keys="公寓 客厅 家庭影院 激光 电视 极简">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="八海影院公寓客厅家庭影院案例，激光电视与极简客厅结合" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <div class="case-meta">家庭影院 · 高层公寓</div>
+            <h3>都市公寓客厅影音一体化方案</h3>
+            <p>不改动承重结构的轻改造方案，八海影院以激光电视搭配隐藏式回音壁与地面低音炮，白天是普通客厅，夜晚一键切换观影模式。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">154</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="都市公寓客厅影音一体化方案">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card case" data-tag="shop" data-keys="私人影院 加盟 县城 六间 包厢">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="八海影院县城六间包厢私人影院加盟店案例" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <div class="case-meta">商业包厢 · 县城加盟店</div>
+            <h3>县城六间包厢私人影院加盟项目</h3>
+            <p>加盟客户从选址到开业共 74 天，八海影院提供包厢模块化图纸、设备清单与三个月运营陪跑，开业后月均上座率稳定回升。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">178</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="县城六间包厢私人影院加盟项目">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card case" data-tag="comm" data-keys="酒店 影音 客房 商务 机房 控制">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="八海影院酒店影音客房改造案例，客床正对投影幕布" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <div class="case-meta">共享影厅 · 精品酒店</div>
+            <h3>精品酒店十二间影音客房改造</h3>
+            <p>在既有客房基础上加装投影与吸声软包，八海影院重点处理床头线路与洗手间串音，让住客在低成本改造下获得影院级体验。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 赞 <span class="like-num">112</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="精品酒店十二间影音客房改造">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的案例，换个关键词或点击“全部”看看吧。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">WORKFLOW</span>
+        <h2>八海影院定制流程：五步交付一个可用的观影空间</h2>
+        <p>流程透明是八海影院的基本原则。每一步都有明确交付物与确认节点，客户知道钱花在哪里、进度走到哪里。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求沟通</h3>
+          <p>确认用途是家庭还是经营、预计座位数、预算区间与施工周期，形成书面需求清单，避免后期反复修改。</p>
+        </div>
+        <div class="step">
+          <h3>上门勘测</h3>
+          <p>工程师实测空间尺寸、结构条件与噪音环境，记录电源与管线位置，为声学与设备配置提供依据。</p>
+        </div>
+        <div class="step">
+          <h3>方案与报价</h3>
+          <p>输出平面图、声场建议、设备清单与分项报价，八海影院采用明码标价，材料品牌与型号逐一列明。</p>
+        </div>
+        <div class="step">
+          <h3>施工集成</h3>
+          <p>隔音、吸声、布线、设备安装与画面调试分阶段验收，关键节点拍照留档，方便后续维护查询。</p>
+        </div>
+        <div class="step">
+          <h3>交付与培训</h3>
+          <p>完成声像校准与多机测试，向客户讲解中控操作、日常保养与故障自查，并提供远程技术支持。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">DATA</span>
+        <h2>用数据说明八海影院的交付能力</h2>
+        <p>以下数据来自八海影院近年项目统计，覆盖住宅与商业两类客户，用于帮助初次接触私人影院的朋友判断投入规模。</p>
+      </div>
+      <div class="numbers">
+        <div class="num"><strong>86%</strong><span>加盟客户首年实现正向现金流</span></div>
+        <div class="num"><strong>4.9</strong><span>家庭影院客户交付满意度评分</span></div>
+        <div class="num"><strong>35%</strong><span>采用轻改造方案的比例</span></div>
+        <div class="num"><strong>72h</strong><span>常用影音设备备件到场时间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">INSIGHT</span>
+        <h2>八海影院行业观察</h2>
+        <p>私人影院与家庭影院的需求正在发生变化，我们从一线项目里整理出三个值得关注的趋势。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>小面积包厢成为私人影院主流选择</h3>
+          <p>近一年新增商业项目中，单间面积在 12 至 20 平方米之间的包厢占比超过六成。八海影院建议创业者优先规划双人与四人包厢，通过提高翻台率摊薄设备与租金成本，而不是一味追求大银幕。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+          <h3>隔音设计正在从“加厚墙体”转向系统组合</h3>
+          <p>单纯增加墙体厚度既占用面积又抬高造价。八海影院在实际项目中采用浮筑地板、弹性龙骨与多层错缝板材的组合做法，在有限厚度内获得更稳定的隔声表现，尤其对低频的抑制更明显。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-30">2026 年 9 月 30 日</time>
+          <h3>家庭影院客户更看重后期易用性</h3>
+          <p>设备参数不再是唯一关注点，客户越来越在意老人和孩子能否自己打开影院。八海影院在新方案中默认配置分场景中控，把复杂的切换动作压缩为一次按键，并使用清晰易懂的图标界面。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于八海影院的常见问题</h2>
+        <p>以下问题来自客户与加盟伙伴的高频咨询，点击标题展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>做一间家庭影院需要多大面积和预算？</summary>
+          <p>八海影院建议理想进深不少于 4.5 米，面积 15 平方米以上可满足两人观影；若仅做客厅轻改造，8 至 12 平方米也可以实施。预算取决于隔音改造程度与设备档位，八海影院会在勘测后给出分项报价，客户可自行决定取舍。</p>
+        </details>
+        <details>
+          <summary>公寓楼里做私人影院会不会吵到邻居？</summary>
+          <p>低频噪音是主要矛盾。八海影院在方案中会通过浮筑地板、弹性吊顶与吸声软包组合处理，并控制低音炮的摆位与增益。多数住宅项目交付后，在正常观影音量下，邻居一侧几乎察觉不到明显振感。</p>
+        </details>
+        <details>
+          <summary>八海影院加盟需要具备哪些条件？</summary>
+          <p>通常需要面积 120 平方米以上的商铺、可办理的相关经营证照，以及愿意投入至少半年时间参与日常运营的负责人。八海影院提供选址评估、平面前置审核、设备集采与运营培训，帮助加盟伙伴少走弯路。</p>
+        </details>
+        <details>
+          <summary>选片库和影片版权如何处理？</summary>
+          <p>八海影院为家庭客户提供本地播放与清晰的正版片源建议，不提供盗版内容；商业客户则按当地要求通过正规渠道采购放映授权。八海影院的技术支持重点是播放系统搭建与片库管理方法，版权合规需由经营方按法规自行落实。</p>
+        </details>
+        <details>
+          <summary>设备后期如何维护，出故障怎么办？</summary>
+          <p>八海影院提供远程诊断与常用备件快速到场服务。投影机建议按滤网周期清洁，功放与中控定期检查散热环境，音效校准可每两到三年复测一次，保证长期使用后的听感稳定。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CONTACT</span>
+        <h2>预约八海影院体验与勘测</h2>
+        <p>留下需求信息，八海影院顾问会在两个工作日内与您联系，确认方案方向与上门勘测时间。</p>
+      </div>
+      <div class="contact">
+        <div>
+          <ul class="contact-info">
+            <li><b>服务热线</b><span>400-860-8823（工作日 9:30–20:30）</span></li>
+            <li><b>品牌地址</b><span>八海影院城市体验中心 · 各城市预约制接待</span></li>
+            <li><b>服务范围</b><span>家庭影院整装、商业包厢、共享影厅与影院加盟咨询</span></li>
+            <li><b>营业时间</b><span>周一至周日 10:00–21:00，节假日不休息</span></li>
+          </ul>
+          <p style="font-size:.9rem;color:var(--ink-2);margin-top:1rem">到店体验可免费观看一段标准测试片，八海影院工程师将现场演示隔音效果、画面校色与中控操作，也可携带自有影片片段进行对比。强烈建议提前预约，避免与施工期撞档。</p>
+        </div>
+        <form class="form-card" id="contactForm" novalidate>
+          <h3>提交需求</h3>
+          <div class="field">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="请输入您的称呼" required>
+          </div>
+          <div class="field">
+            <label for="phone">联系电话</label>
+            <input id="phone" name="phone" type="tel" placeholder="请输入手机号" required>
+          </div>
+          <div class="field">
+            <label for="type">需求类型</label>
+            <select id="type" name="type">
+              <option>家庭影院整装</option>
+              <option>商业私人影院包厢</option>
+              <option>共享影厅 / 酒店改造</option>
+              <option>八海影院加盟咨询</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="msg">补充说明</label>
+            <textarea id="msg" name="msg" placeholder="例如面积、楼层、预算区间或希望完工时间"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%">提交预约</button>
+          <p class="form-tip">提交即表示同意八海影院顾问通过电话与您沟通方案细节。</p>
+          <div class="form-ok" id="formOk" role="status">已收到您的预约信息，八海影院顾问会尽快与您联系。</div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>八海影院</h4>
+      <p>八海影院专注私人影院、家庭影院与小型放映空间的设计集成，以声学设计为底子，以完整观影体验为目标，为住宅与商业客户提供可落地的影音方案。</p>
+      <p>私人影院 · 家庭影院 · 影院加盟 · 声学改造</p>
+    </div>
+    <div>
+      <h4>服务导航</h4>
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#services">影院服务</a></li>
+        <li><a href="#cases">实景案例</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>合作与支持</h4>
+      <ul>
+        <li><a href="#contact">预约到店体验</a></li>
+        <li><a href="#process">定制流程说明</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 八海影院 版权所有</span>
+    <span>私人影院定制 · 家庭影院集成 · 影院加盟服务</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastTimer=null;
+  var toastEl=document.getElementById('toast');
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 案例筛选 + 搜索 */
+  var tagBar=document.getElementById('tagBar');
+  var caseSearch=document.getElementById('caseSearch');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=caseSearch.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tagOk=(currentTag==='all'||card.dataset.tag===currentTag);
+      var keyAll=(card.dataset.keys+' '+card.textContent).toLowerCase();
+      var kwOk=(kw===''||keyAll.indexOf(kw)>-1);
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible!==0;
+  }
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag-btn');
+    if(!btn)return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag-btn'),function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    currentTag=btn.dataset.tag;
+    applyFilter();
+  });
+  caseSearch.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.like-num');
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      var base=parseInt(num.dataset.base||num.textContent,10);
+      num.dataset.base=base;
+      num.textContent=on?base+1:base;
+      toast(on?'感谢您的认可':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve,reject){
+      try{
+        var ta=document.createElement('textarea');
+        ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);resolve();
+      }catch(err){reject(err);}
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var title=btn.dataset.title||'八海影院案例';
+      var link=location.origin+location.pathname+'#cases';
+      copyText(link+' 《'+title+'》').then(function(){
+        toast('案例链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){topBtn.classList.add('show');}
+    else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 表单提交反馈 */
+  var contactForm=document.getElementById('contactForm');
+  var formOk=document.getElementById('formOk');
+  contactForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('name').value.trim();
+    var phone=document.getElementById('phone').value.trim();
+    if(!name||!phone){
+      openModal('请完善信息','称呼与联系电话为必填项，填写后八海影院顾问才能与您取得联系。');
+      return;
+    }
+    if(!/^[0-9+\-\s]{7,20}$/.test(phone)){
+      openModal('号码格式有误','请输入正确的联系电话格式，方便八海影院顾问回电确认。');
+      return;
+    }
+    contactForm.reset();
+    formOk.classList.add('show');
+    toast('预约提交成功');
+    setTimeout(function(){formOk.classList.remove('show');},6000);
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(t,txt){
+    modalTitle.textContent=t;
+    modalText.textContent=txt;
+    modal.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){modal.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show'))closeModal();});
+
+  /* FAQ 展开时关闭其他（保持层级清晰） */
+  var details=document.querySelectorAll('.faq details');
+  details.forEach(function(d){
+    d.addEventListener('toggle',function(){
+      if(d.open){
+        details.forEach(function(o){if(o!==d)o.open=false;});
+      }
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"八海影院",
+  "alternateName":"BAHAI CINEMA",
+  "url":"https://www.bahai-cinema.example/",
+  "description":"八海影院是专注私人影院与家庭影院的品牌，提供影院加盟、影音设备集成、声学隔音改造与空间定制服务。",
+  "areaServed":"中国",
+  "knowsAbout":["私人影院","家庭影院","影院加盟","声学隔音","影音设备集成"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"400-860-8823",
+    "contactType":"customer service",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Website",
+  "name":"八海影院",
+  "url":"https://www.bahai-cinema.example/",
+  "inLanguage":"zh-CN",
+  "about":"八海影院私人影院与家庭影院定制服务",
+  "dateModified":"2026-12-03"
+}
+</script>
+</body>
+</html>
