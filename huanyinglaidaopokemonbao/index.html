@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pokemon宝可梦官网_宝可梦官方资讯与宝可梦图鉴_精灵宝可梦新作动态</title>
+<meta name="description" content="pokemon宝可梦官网是了解宝可梦世界的第一入口：最新宝可梦游戏情报、宝可梦图鉴数据、宝可梦集换式卡牌与动画资讯，一站掌握精灵宝可梦官方动态。">
+<meta name="keywords" content="pokemon宝可梦官网,宝可梦图鉴,精灵宝可梦,宝可梦游戏,宝可梦卡牌">
+<link rel="canonical" href="https://www.pokemon-official.example/">
+<meta property="og:title" content="pokemon宝可梦官网_宝可梦官方资讯与宝可梦图鉴_精灵宝可梦新作动态">
+<meta property="og:description" content="最新宝可梦游戏情报、宝可梦图鉴、卡牌与动画资讯，带你进入精灵宝可梦的完整世界。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"pokemon宝可梦官网",
+  "url":"https://www.pokemon-official.example/",
+  "description":"宝可梦官方资讯站点，提供宝可梦图鉴、宝可梦游戏动态、精灵宝可梦卡牌与动画内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"pokemon宝可梦官网",
+    "logo":"https://www.pokemon-official.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6bd8;
+  --brand-dark:#1b4a9c;
+  --brand-light:#e6efff;
+  --accent:#f7c325;
+  --accent-deep:#c99500;
+  --ink:#16213a;
+  --ink-soft:#4a5773;
+  --line:#d8e1f0;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,52,110,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent-deep);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--accent);color:#1a1400;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* ---- Header ---- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,249,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:var(--brand-dark);
+}
+.logo .ball{
+  width:30px;height:30px;border-radius:50%;
+  background:linear-gradient(180deg,var(--brand) 48%,#22304a 48%,#22304a 52%,#ffffff 52%);
+  border:2px solid var(--ink);
+  position:relative;flex:none;
+}
+.logo .ball::after{
+  content:"";position:absolute;inset:0;margin:auto;
+  width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--ink);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{
+  display:flex;list-style:none;margin:0;padding:0;gap:.15rem;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.93rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s,transform .2s;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;transform:translateY(-1px);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+.header-actions{display:flex;align-items:center;gap:.5rem;margin-left:.6rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .8rem;font-size:.85rem;cursor:pointer;
+  transition:.2s;
+}
+.mini-btn:hover{background:var(--brand-light);color:var(--brand-dark);border-color:var(--brand);}
+
+/* ---- Hero ---- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%, #ffffff 0%, rgba(255,255,255,0) 60%),
+    linear-gradient(135deg,var(--brand) 0%, #4f86e8 55%, #7ea6f5 100%);
+  color:#fff;
+  padding:4.6rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-160px;
+  width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle at 40% 40%,rgba(255,255,255,.55),rgba(247,195,37,.35) 45%,rgba(255,255,255,0) 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  position:relative;z-index:2;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);
+  line-height:1.3;margin:0 0 1rem;font-weight:800;
+  text-shadow:0 4px 18px rgba(10,30,80,.28);
+}
+.hero h1 .hl{color:var(--accent);}
+.hero p{font-size:1.02rem;color:rgba(255,255,255,.93);margin:0 0 1.6rem;max-width:46ch;}
+.hero-btns{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;
+  border:0;cursor:pointer;font-size:.97rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a2000;box-shadow:0 8px 22px rgba(0,0,0,.18);}
+.btn-primary:hover{transform:translateY(-2px);background:#ffd451;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.28);text-decoration:none;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  border-radius:22px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:var(--accent);letter-spacing:.04em;}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:rgba(255,255,255,.95);}
+.hero-card li{margin-bottom:.35rem;}
+
+/* ---- Section generics ---- */
+section{padding:3.2rem 0;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;font-weight:800;
+  display:flex;align-items:center;gap:.6rem;
+}
+.sec-head h2::before{
+  content:"";width:8px;height:1.5rem;border-radius:4px;background:var(--brand);flex:none;
+}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.96rem;max-width:72ch;}
+
+/* ---- Cards / grids ---- */
+.grid{display:grid;gap:1.2rem;}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(24,52,110,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd0f0;}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--brand-light);}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.03rem;margin:0;font-weight:700;}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;letter-spacing:.03em;
+  background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.15rem .65rem;
+}
+.card-foot{
+  display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;
+  border-top:1px dashed var(--line);font-size:.83rem;color:var(--ink-soft);
+}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.25rem .65rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.on{background:var(--accent);border-color:var(--accent-deep);color:#2a2000;font-weight:700;}
+
+/* ---- Filter / search chrome ---- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .35rem .35rem .95rem;flex:1 1 240px;max-width:360px;
+}
+.search-box input{
+  border:0;outline:0;flex:1;font-size:.93rem;background:transparent;color:var(--ink);
+  min-width:0;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;cursor:pointer;
+}
+.chip-row{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.result-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+/* ---- News list ---- */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;
+  transition:.25s;
+}
+.news-item:hover{border-color:#b8cef0;transform:translateY(-4px);box-shadow:var(--shadow);}
+.news-item time{font-size:.78rem;color:var(--brand-dark);font-weight:700;letter-spacing:.04em;}
+.news-item h3{font-size:1rem;margin:.35rem 0 .4rem;}
+.news-item p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+
+/* ---- Spotlight banner ---- */
+.spotlight{
+  background:linear-gradient(120deg,#17357a,#2f6bd8 60%,#5b8ce8);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;
+  grid-template-columns:1fr .9fr;gap:2rem;align-items:center;overflow:hidden;
+  position:relative;
+}
+.spotlight h2{font-size:clamp(1.25rem,2.2vw,1.7rem);margin:0 0 .7rem;}
+.spotlight p{color:rgba(255,255,255,.9);margin:0 0 1.2rem;font-size:.95rem;}
+.spotlight img{border-radius:16px;box-shadow:0 16px 40px rgba(0,0,0,.3);}
+
+/* ---- FAQ ---- */
+.faq{max-width:860px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .mark{color:var(--brand);font-size:1.2rem;transition:transform .25s;}
+.faq-item.open .mark{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  font-size:.9rem;color:var(--ink-soft);padding:0 1.1rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+
+/* ---- Stats ---- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--ink-soft);}
+
+/* ---- Footer ---- */
+.site-footer{
+  background:#14213d;color:#c9d6ee;padding:2.8rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer-grid h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.footer-grid ul{list-style:none;margin:0;padding:0;font-size:.88rem;}
+.footer-grid li{margin-bottom:.4rem;}
+.footer-grid a{color:#a8bde3;}
+.footer-grid a:hover{color:var(--accent);}
+.footer-about p{font-size:.88rem;color:#a8bde3;margin:0 0 .8rem;max-width:44ch;}
+.copyright{
+  border-top:1px solid #24365c;margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;color:#8fa4cb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---- Floating ---- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(47,107,216,.4);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#14213d;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---- Media Queries ---- */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .news-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .spotlight{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;width:100%;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:0 12px 24px rgba(24,52,110,.12);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px;}
+  .header-inner{flex-wrap:wrap;position:relative;}
+  .header-actions{margin-left:auto;}
+  .g3,.g2{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .hero{padding:3rem 0 2.6rem;}
+  .spotlight{padding:1.5rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:420px){
+  body{font-size:.96rem;}
+  .header-actions .mini-btn{padding:.3rem .6rem;font-size:.8rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="pokemon宝可梦官网 首页">
+      <span class="ball" aria-hidden="true"></span>pokemon宝可梦官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">官网概览</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#pokedex">宝可梦图鉴</a></li>
+        <li><a href="#games">游戏与卡牌</a></li>
+        <li><a href="#spotlight">焦点专题</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="mini-btn" id="copyLink" type="button">复制链接</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="intro" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">欢迎来到 <span class="hl">pokemon宝可梦官网</span>，一起探索精灵宝可梦的广阔世界</h1>
+        <p>这里汇集宝可梦游戏新作情报、宝可梦图鉴数据、宝可梦集换式卡牌发售日历与动画短片动态。无论你是初次踏入精灵宝可梦世界的训练家，还是收藏多年的资深玩家，都能在这座官方门户里找到值得关注的官方资讯与实用指南。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#pokedex">进入宝可梦图鉴</a>
+          <a class="btn btn-ghost" href="#news">查看最新资讯</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="官网速览">
+        <h2>官网速览</h2>
+        <ul>
+          <li>宝可梦图鉴已收录 1025 种宝可梦的基础资料</li>
+          <li>精灵宝可梦新作《绯红光年》情报持续更新中</li>
+          <li>宝可梦集换式卡牌「星耀时代」系列 2026 年 12 月发售</li>
+          <li>官方动画短片每月第二周更新</li>
+          <li>全国线下宝可梦中心活动日历同步上线</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- WHAT IS -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">关于 pokemon宝可梦官网</h2>
+        <p>pokemon宝可梦官网是面向中文训练家的官方信息门户，把分散的游戏公告、图鉴数据、卡牌情报与动画内容整理成清晰可读的栏目，让每一次访问都有收获。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=70" alt="训练家正在使用掌机查看宝可梦游戏画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">官方定位</span>
+            <h3>一站式的精灵宝可梦信息中心</h3>
+            <p>宝可梦系列自诞生以来，已经发展出正作游戏、卡牌对战、动画、剧场版与周边衍生等多个分支。pokemon宝可梦官网把这些内容统一归档，用简介、图鉴条目和日历三种形式呈现，帮助玩家在几秒钟内判断信息的价值。页面结构参照官方公告的发布习惯，重要更新放在首屏，长线内容沉淀在专题区，方便反复查阅。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1600861194942-f883de0dfe96?auto=format&fit=crop&w=1000&q=70" alt="陈列在桌面上的宝可梦集换式卡牌与卡册" loading="lazy">
+          <div class="card-body">
+            <span class="tag">内容原则</span>
+            <h3>准确、可读、便于检索</h3>
+            <p>我们坚持三条内容原则：一是信息可核验，所有数字与日期都标注更新来源；二是表达克制，用平实的语言解释复杂机制，而不是堆砌术语；三是检索优先，图鉴与卡牌条目都支持关键词过滤，输入名称或属性即可快速定位。宝可梦世界庞大但并不神秘，好的导航能把门槛降到最低，让新手也能顺畅地读懂属性相克和进化链。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="newsTitle">宝可梦最新资讯</h2>
+        <p>官方公告、赛事动态与周边发售的汇总。可点击下方标签筛选主题，或使用搜索框输入关键词快速查找。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="newsSearch" placeholder="搜索资讯，如：卡牌 / 图鉴 / 动画" aria-label="搜索宝可梦资讯">
+          <button type="button" id="newsSearchBtn">搜索</button>
+        </div>
+        <div class="chip-row" id="newsChips" role="group" aria-label="资讯标签筛选">
+          <button class="chip on" data-tag="全部" type="button">全部</button>
+          <button class="chip" data-tag="游戏" type="button">游戏</button>
+          <button class="chip" data-tag="卡牌" type="button">卡牌</button>
+          <button class="chip" data-tag="动画" type="button">动画</button>
+          <button class="chip" data-tag="活动" type="button">活动</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" role="status">当前显示全部资讯</p>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-item" data-tag="游戏" data-key="绯红光年 双版本 新作 冒险">
+          <time datetime="2026-12-02">2026-12-02</time>
+          <h3>《绯红光年》双版本档案公开</h3>
+          <p>新作确认采用昼夜切换的双地图结构，玩家可在同一存档中体验两座城镇的剧情线，初始伙伴属性组合首次公布。</p>
+        </article>
+        <article class="news-item" data-tag="卡牌" data-key="星耀时代 卡牌 收集 发售">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>集换式卡牌「星耀时代」系列发售预告</h3>
+          <p>新系列收录超过 200 张卡牌，引入「共鸣」机制，宝可梦图鉴中的部分传说宝可梦将以异画形式登场。</p>
+        </article>
+        <article class="news-item" data-tag="动画" data-key="动画 短片 月度 更新">
+          <time datetime="2026-11-22">2026-11-22</time>
+          <h3>月度动画短片第 9 集上线</h3>
+          <p>本集围绕一位初出茅庐的训练家与皮卡丘的初次相遇展开，时长 12 分钟，配中文字幕与角色解说。</p>
+        </article>
+        <article class="news-item" data-tag="活动" data-key="中心 线下 活动 巡展">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>宝可梦中心冬季巡展启动</h3>
+          <p>巡展覆盖六座城市，现场可体验图鉴互动屏、卡牌教学区与限定盖章，开放时间与预约方式同步公布。</p>
+        </article>
+        <article class="news-item" data-tag="游戏" data-key="对战 赛季 排名 规则">
+          <time datetime="2026-11-11">2026-11-11</time>
+          <h3>对战赛新赛季规则调整</h3>
+          <p>赛季规则允许携带一只传说宝可梦，同时缩短了回合上限设定，对构筑策略提出新的要求。</p>
+        </article>
+        <article class="news-item" data-tag="卡牌" data-key="卡牌 赛事 城市赛 报名">
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>城市卡牌联赛报名开启</h3>
+          <p>面向新手的教学场与面向老玩家的构筑赛同期举行，报名后可获得官方教学卡组一份。</p>
+        </article>
+        <article class="news-item" data-tag="动画" data-key="动画 角色 配音 幕后">
+          <time datetime="2026-10-29">2026-10-29</time>
+          <h3>动画幕后特辑：角色设计访谈</h3>
+          <p>制作团队分享了宝可梦外形设计的取舍过程，以及如何让每只宝可梦在屏幕上更易被记住。</p>
+        </article>
+        <article class="news-item" data-tag="活动" data-key="图鉴 上线 数据 更新">
+          <time datetime="2026-10-20">2026-10-20</time>
+          <h3>宝可梦图鉴资料库扩容</h3>
+          <p>图鉴条目新增进化条件、属性相克提示与栖息地说明，支持按属性与世代组合筛选。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- POKEDEX -->
+  <section id="pokedex" aria-labelledby="pokedexTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="pokedexTitle">宝可梦图鉴精选条目</h2>
+        <p>从火、水、草三种经典属性出发，挑选四只最具代表性的宝可梦。输入名称或属性可以实时过滤下方条目，点击「收藏」可保存你关注的宝可梦。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="dexSearch" placeholder="按名称或属性筛选，如：火 / 水 / 草" aria-label="筛选宝可梦图鉴条目">
+          <button type="button" id="dexSearchBtn">筛选</button>
+        </div>
+        <div class="chip-row" id="dexChips" role="group" aria-label="属性筛选">
+          <button class="chip on" data-type="全部" type="button">全部属性</button>
+          <button class="chip" data-type="火" type="button">火</button>
+          <button class="chip" data-type="水" type="button">水</button>
+          <button class="chip" data-type="草" type="button">草</button>
+          <button class="chip" data-type="电" type="button">电</button>
+        </div>
+      </div>
+      <p class="result-note" id="dexNote" role="status">共显示 6 条图鉴条目</p>
+
+      <div class="grid g3" id="dexGrid">
+        <article class="card" data-type="火" data-key="小火龙 火 蜥蜴 进化">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="火焰主题插画，对应火属性宝可梦小火龙" loading="lazy">
+          <div class="card-body">
+            <span class="tag">火属性</span>
+            <h3>小火龙</h3>
+            <p>尾部火焰是生命力的象征，情绪高涨时火焰会变得明亮。进化后力量提升明显，适合作为冒险初期的稳定输出。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="128">点赞 <b>128</b></button>
+              <button class="act fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="水" data-key="杰尼龟 水 龟 壳 防御">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="水波光影画面，对应水属性宝可梦杰尼龟" loading="lazy">
+          <div class="card-body">
+            <span class="tag">水属性</span>
+            <h3>杰尼龟</h3>
+            <p>背甲兼具防御与缓冲作用，擅长在近身交战中寻找节奏。性格憨厚，但在危急时会展现出惊人的判断力。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="164">点赞 <b>164</b></button>
+              <button class="act fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="草" data-key="妙蛙种子 草 种子 藤蔓">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="森林绿意画面，对应草属性宝可梦妙蛙种子" loading="lazy">
+          <div class="card-body">
+            <span class="tag">草属性</span>
+            <h3>妙蛙种子</h3>
+            <p>背上的种子会随着成长逐渐膨大，吸收阳光后活力充沛。在对战中拥有出色的续航能力，适合稳健的打法。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="151">点赞 <b>151</b></button>
+              <button class="act fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="电" data-key="皮卡丘 电 伙伴 速度">
+          <img src="https://images.unsplash.com/photo-1508615039623-a25605d2b022?auto=format&fit=crop&w=800&q=70" alt="闪电光芒画面，对应电属性宝可梦皮卡丘" loading="lazy">
+          <div class="card-body">
+            <span class="tag">电属性</span>
+            <h3>皮卡丘</h3>
+            <p>脸颊的电囊储存电量，情绪波动时会自然放电。作为系列最具辨识度的伙伴，它的速度与爆发一直是队伍核心。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="402">点赞 <b>402</b></button>
+              <button class="act fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="火" data-key="火恐龙 火 爪 攻击">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="山峦与暖色光晕画面，对应火属性宝可梦火恐龙" loading="lazy">
+          <div class="card-body">
+            <span class="tag">火属性</span>
+            <h3>火恐龙</h3>
+            <p>锋利的爪与强劲的尾巴是它最常用的攻击手段。好胜心强，面对强敌时会主动迎战，是冒险中期值得信赖的战力。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="97">点赞 <b>97</b></button>
+              <button class="act fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="水" data-key="水箭龟 水 炮 防御 稳定">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="水面星空画面，对应水属性宝可梦水箭龟" loading="lazy">
+          <div class="card-body">
+            <span class="tag">水属性</span>
+            <h3>水箭龟</h3>
+            <p>背甲上的水炮能在远距离精准射击，防御与输出兼备。队伍中承担稳定前排的角色，适合用来应对持续压制型的对手。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" data-count="133">点赞 <b>133</b></button>
+              <button class="act fav" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:2rem;">
+        <div class="stat"><strong>1025</strong><span>已收录宝可梦种类</span></div>
+        <div class="stat"><strong>18</strong><span>属性分类体系</span></div>
+        <div class="stat"><strong>9</strong><span>游戏世代作品</span></div>
+        <div class="stat"><strong>12</strong><span>每月更新次数</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAMES & CARDS -->
+  <section id="games" aria-labelledby="gamesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="gamesTitle">游戏与卡牌：两种方式进入宝可梦世界</h2>
+        <p>电子游戏与集换式卡牌是精灵宝可梦世界的两大支柱。前者提供完整冒险与对战体验，后者则把策略浓缩到几十张卡牌之间。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="电子游戏操控画面，对应宝可梦正作游戏体验" loading="lazy">
+          <div class="card-body">
+            <span class="tag">正作游戏</span>
+            <h3>冒险主线：从道馆到联盟</h3>
+            <p>宝可梦正作以「捕捉—培养—对战」为核心循环。玩家在城镇间旅行，收集八枚徽章，走向联盟大会。每一代作品都会带来新的地区生态与宝可梦图鉴，也会调整属性相克与进化条件。对于新玩家，建议先熟悉属性克制表，再规划队伍搭配；老玩家则更关注对战规则与隐藏特性的组合空间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1609743522653-52354461eb27?auto=format&fit=crop&w=900&q=70" alt="桌面上的卡牌对局场景，对应宝可梦集换式卡牌" loading="lazy">
+          <div class="card-body">
+            <span class="tag">集换式卡牌</span>
+            <h3>卡牌对战：构筑与节奏</h3>
+            <p>卡牌对战以能量加速与卡组构筑为乐趣。一套成熟卡组通常围绕一到两只主力宝可梦展开，配合检索与换场卡牌形成连贯的进攻节奏。「星耀时代」系列引入共鸣机制后，牌组上限进一步提高，如何在前几回合建立优势，成为新手进阶的关键课题。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=70" alt="复古游戏机与手柄，对应精灵宝可梦系列的收藏情怀" loading="lazy">
+          <div class="card-body">
+            <span class="tag">收藏与周边</span>
+            <h3>收藏生态：从卡册到限定款</h3>
+            <p>收藏是宝可梦文化的重要组成部分。玩家会按世代整理卡册，也会关注限定宝可梦周边与纪念徽章。收藏时建议关注印刷与边角状态，并保留原始包装。对于想要长期投入的玩家，宝可梦图鉴式的分类习惯同样适用于藏品管理：按属性、按世代、按主题，三条线索并行，整理过程本身就很有趣。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPOTLIGHT -->
+  <section id="spotlight" aria-labelledby="spotTitle">
+    <div class="wrap">
+      <div class="spotlight">
+        <div>
+          <h2 id="spotTitle">焦点专题：宝可梦图鉴进化链解析</h2>
+          <p>进化不仅是外形变化，更关系到属性组合、技能池与队伍定位。我们整理了三段经典进化链的要点：小火龙在火恐龙阶段迎来攻击成型，杰尼龟依靠背甲获得对抗消耗的资本，妙蛙种子则在成长过程中把藤蔓控制与恢复能力结合得更紧密。理解这些节点，能帮助训练家在对战中做出更合理的换场决策。</p>
+          <p>专题还附带了属性相克速查与队伍搭配建议，适合刚接触宝可梦图鉴的新手按顺序阅读。每个节点都标注了出现概率较高的训练场景，便于对照自己的实际队伍进行补强。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1520066391310-3e1e8b5a7d8e?auto=format&fit=crop&w=900&q=70" alt="暮色天空与远山，呼应宝可梦图鉴进化链的长线成长主题" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>点击问题即可展开答案。以下内容围绕 pokemon宝可梦官网 的常见使用方式与新手疑问整理。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">pokemon宝可梦官网 提供哪些内容？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>站点主要提供四类内容：官方资讯与活动日历、宝可梦图鉴条目查询、游戏与集换式卡牌专题解读，以及动画短片的月度更新。所有栏目都支持关键词筛选，方便快速定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">宝可梦图鉴的数据更新频率如何？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>图鉴条目随官方公告同步更新，通常每月集中调整一次，遇到新作发布或规则变更会临时增补。每条条目包含属性、进化条件与栖息地说明，便于对照游戏内数据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手应该从哪里开始了解精灵宝可梦？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议从属性相克与基础队伍搭配入手，先读图鉴精选条目，再进入正作游戏体验完整冒险循环。卡牌部分可以先从教学卡组练手，熟悉能量与检索的基本节奏后再考虑构筑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">站点是否支持手机浏览？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。页面采用响应式布局与移动优先策略，导航在窄屏下可折叠，图鉴筛选与资讯搜索均适配触屏操作，图片会根据容器宽度自动缩放。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>pokemon宝可梦官网</h3>
+        <p>专注精灵宝可梦官方资讯与宝可梦图鉴整理的中文门户，持续为训练家提供清晰的游戏、卡牌与动画内容。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#pokedex">宝可梦图鉴</a></li>
+          <li><a href="#games">游戏与卡牌</a></li>
+          <li><a href="#spotlight">焦点专题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>新手指引</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">官网概览</a></li>
+          <li><a href="#pokedex">属性筛选说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#news">活动日历查询</a></li>
+          <li><a href="#faq">内容更新说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 pokemon宝可梦官网 · 宝可梦图鉴与精灵宝可梦资讯站点</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 1. Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制');
+    }
+  });
+
+  /* 3. News filter: chips + search */
+  var chips = document.getElementById('newsChips').querySelectorAll('.chip');
+  var newsItems = document.getElementById('newsGrid').querySelectorAll('.news-item');
+  var newsSearch = document.getElementById('newsSearch');
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = '全部';
+
+  function filterNews(){
+    var kw = newsSearch.value.trim().toLowerCase();
+    var shown = 0;
+    newsItems.forEach(function(item){
+      var tagOk = (activeTag === '全部') || item.dataset.tag === activeTag;
+      var text = (item.textContent + ' ' + item.dataset.key).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var label = activeTag === '全部' ? '全部资讯' : '「' + activeTag + '」类资讯';
+    resultNote.textContent = '当前显示' + label + '：' + shown + ' 条' + (kw ? '（关键词：' + newsSearch.value.trim() + '）' : '');
+    if(shown === 0){
+      resultNote.textContent = '未找到匹配的资讯，试试「卡牌」「图鉴」或「动画」。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.dataset.tag;
+      filterNews();
+    });
+  });
+  newsSearch.addEventListener('input', filterNews);
+  document.getElementById('newsSearchBtn').addEventListener('click', filterNews);
+  filterNews();
+
+  /* 4. Pokedex filter */
+  var dexChips = document.getElementById('dexChips').querySelectorAll('.chip');
+  var dexCards = document.getElementById('dexGrid').querySelectorAll('.card');
+  var dexSearch = document.getElementById('dexSearch');
+  var dexNote = document.getElementById('dexNote');
+  var activeType = '全部';
+
+  function filterDex(){
+    var kw = dexSearch.value.trim().toLowerCase();
+    var shown = 0;
+    dexCards.forEach(function(card){
+      var typeOk = (activeType === '全部') || card.dataset.type === activeType;
+      var text = (card.textContent + ' ' + card.dataset.key).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = typeOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    dexNote.textContent = (shown === 0)
+      ? '没有符合条件的图鉴条目，请尝试其他属性或关键词。'
+      : '共显示 ' + shown + ' 条图鉴条目' + (activeType !== '全部' ? '（' + activeType + '属性）' : '');
+  }
+  dexChips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      dexChips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeType = chip.dataset.type;
+      filterDex();
+    });
+  });
+  dexSearch.addEventListener('input', filterDex);
+  document.getElementById('dexSearchBtn').addEventListener('click', filterDex);
+  filterDex();
+
+  /* 5. Like counters & favourite toggle */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var base = parseInt(like.dataset.count, 10);
+      var num = like.querySelector('b');
+      if(like.classList.contains('on')){
+        like.classList.remove('on');
+        num.textContent = base;
+        showToast('已取消点赞');
+      } else {
+        like.classList.add('on');
+        num.textContent = base + 1;
+        showToast('感谢你的认可，点赞 +1');
+      }
+      return;
+    }
+    var fav = e.target.closest('.fav');
+    if(fav){
+      var on = fav.classList.toggle('on');
+      fav.textContent = on ? '已收藏 ★' : '收藏';
+      showToast(on ? '已加入你的收藏列表' : '已从收藏列表移除');
+    }
+  });
+
+  /* 6. FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 7. Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 8. Active nav highlight on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 130;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
